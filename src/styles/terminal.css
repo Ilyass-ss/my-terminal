@@ -1,0 +1,17 @@
+/* Mine */
+.terminal-container {
+    font-family: monospace;
+}
+
+.terminal-container::-webkit-scrollbar {
+    width: 10px;
+}
+
+.terminal-container::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.terminal-container::-webkit-scrollbar-thumb {
+    background: rgb(159, 159, 159);
+    border-radius: 0px;
+}
